@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pak Weather — prototype download (BesTel)</title>
+<style>
+  :root { --navy:#1B3A6B; --blue:#1F4E9A; --green:#4FA837; --ink:#14181C; --dim:#5A6470; --card:#F3F6FA; --line:#DDE4EE; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:#fff; line-height:1.5; }
+  header { background:var(--navy); color:#fff; padding:28px 20px 30px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  .kicker { font-size:12px; letter-spacing:2px; text-transform:uppercase; color:#9EC3F0; font-weight:700; }
+  h1 { margin:6px 0 4px; font-size:30px; line-height:1.2; }
+  .sub { color:#C9D6EA; font-size:15px; margin:0; }
+  main { padding:24px 20px 40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin-bottom:18px; }
+  .row { display:flex; gap:22px; align-items:center; flex-wrap:wrap; }
+  .qr { width:180px; height:180px; background:#fff; border-radius:10px; padding:6px; border:1px solid var(--line); }
+  .btn { display:inline-block; background:var(--green); color:#fff; text-decoration:none; font-weight:700; font-size:17px;
+         padding:14px 22px; border-radius:10px; }
+  .btn:focus, .btn:hover { background:#3F8C2B; outline:3px solid #9FD58C; }
+  .meta { font-size:13px; color:var(--dim); margin-top:10px; word-break:break-all; }
+  h2 { font-size:19px; margin:0 0 10px; color:var(--navy); }
+  ol, ul { margin:0; padding-left:22px; }
+  li { margin:6px 0; }
+  .note { font-size:13px; color:var(--dim); }
+  footer { border-top:1px solid var(--line); padding:16px 20px; font-size:13px; color:var(--dim); }
+  code { background:#fff; border:1px solid var(--line); border-radius:6px; padding:1px 5px; font-size:12.5px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kicker">Prototype build · for evaluation</div>
+  <h1>Pak Weather</h1>
+  <p class="sub">Weather prototype developed by BesTel Communications (Pvt) Ltd for evaluation by the Pakistan Meteorological Department.</p>
+</div></header>
+
+<main class="wrap">
+  <section class="card">
+    <div class="row">
+      <img class="qr" src="qr.svg" alt="QR code linking to this download page">
+      <div>
+        <h2>Android</h2>
+        <a class="btn" href="Pak-Weather.apk" download>Download Android app (APK)</a>
+        <div class="meta">Version 1.0.0 · 84 MB · Android 7.0 or later (ARM 32 / 64-bit)<br>
+          SHA-256: <code>916fd2d3ef3fbf198868386025bda42fd48b12cc0fc8e57eadd1e3db65dc9cb8</code></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Install on Android</h2>
+    <ol>
+      <li>Open this page on the phone (scan the QR code) and tap <strong>Download Android app (APK)</strong>.</li>
+      <li>Open the downloaded file. If asked, allow <strong>Install unknown apps</strong> for your browser or file manager.</li>
+      <li>If Google Play Protect shows "unrecognised app", choose <strong>More details → Install anyway</strong> — the build is a prototype and is not yet on Google Play.</li>
+      <li>Open <strong>Pak Weather</strong> and allow location access for local weather.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>iOS (iPhone)</h2>
+    <p style="margin-top:0">Apple does not allow an app file to be installed directly the way an Android APK can. The iOS build is
+      distributed through Apple <strong>TestFlight</strong>:</p>
+    <ol>
+      <li>Send the Apple ID email address of each tester to <a href="mailto:saim.abbas@bestel.tech?subject=Pak%20Weather%20TestFlight%20invitation">saim.abbas@bestel.tech</a>.</li>
+      <li>Install Apple's free <strong>TestFlight</strong> app from the App Store.</li>
+      <li>Open the invitation email on the iPhone, accept it in TestFlight, then tap <strong>Install</strong>.</li>
+    </ol>
+    <p class="note">TestFlight builds stay installable for 90 days; new builds are pushed to the same testers.</p>
+  </section>
+
+  <p class="note">This is a prototype for evaluation, not an official PMD release. Forecast and map data come from live public
+    sources; PMD warnings in the prototype are sample bulletins and are labelled as such in the app.</p>
+</main>
+
+<footer><div class="wrap">BesTel Communications (Pvt) Ltd · 19-Babar Block, New Garden Town, Lahore, Pakistan · <a href="https://bestel.tech">bestel.tech</a></div></footer>
+</body>
+</html>
